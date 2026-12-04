@@ -1,0 +1,16 @@
+activity,week,title,kind
+lab01_hello,1,Lab greeting,core
+lab02_score_total,2,Scoreboard total,core
+lab02_temperature,2,Temperature check,core
+lab02_share_cards,2,Share the cards,core
+lab03_launch,3,Launch countdown,core
+lab03_even_numbers,3,Even numbers,core
+lab03_tile_pattern,3,Tile pattern,core
+lab04_digits,4,Digits of pi,core
+lab04_array_stats,4,Scan and inspect an array,core
+lab04_points,4,Store points of a shape,core
+lab04_grid_totals,4,Grid totals,core
+lab04_debug_reverse,4,Debug a reversed array,practice
+lab04_array_search,4,Search an array,practice
+lab04_savings,4,A year of savings,practice
+lab04_transpose,4,Transpose a grid,extension

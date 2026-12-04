@@ -10,7 +10,11 @@ activity() {
     if C101 admin activity-summary "$activity_id" >/dev/null 2>&1; then
         printf 'Keeping activity %s\n' "$activity_id"
     else
-        C101 admin create "$activity_id"
+        if [ -f "$labs_dir/${week:-}/starter/$source_file" ]; then
+            C101 admin create "$activity_id" "$labs_dir/$week/starter/$source_file"
+        else
+            C101 admin create "$activity_id"
+        fi
         printf 'Created activity %s\n' "$activity_id"
     fi
 }
